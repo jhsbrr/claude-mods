@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "jhsbrr" },
+  "plugins": [
+    {
+      "name": "context-tide",
+      "source": "./context-tide",
+      "description": "A dark theme whose backdrop fills like a tide as the context window fills, with a ring counting down the prompt cache."
+    }
+  ]
+}
